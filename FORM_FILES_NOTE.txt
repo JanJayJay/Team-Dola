@@ -1,0 +1,1 @@
+This project does not include a .form file because its Swing interface is built directly in SchoolAttendanceApp.java. NetBeans .form files are generated and maintained by the GUI Builder and are not required to compile or run this project. The Java source is the authoritative GUI implementation.

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="School_ID_RFID_Attendance_System" default="run" basedir=".">
+    <description>School ID RFID Attendance System</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>

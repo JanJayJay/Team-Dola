@@ -1,0 +1,1 @@
+Assets folder for School ID RFID Attendance System.\nattendance-icon.png is a simple application icon placeholder.\n
